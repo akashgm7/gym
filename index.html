@@ -1,0 +1,350 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>FitForge — AI-Powered Personal Fitness Coach</title>
+  <meta name="description" content="Get a personalized diet plan, workout routine, and daily schedule crafted by an elite AI fitness coach. Tailored for Indian lifestyles." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=Outfit:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="index.css" />
+</head>
+<body>
+  <div class="bg-orbs">
+    <div class="orb orb-1"></div>
+    <div class="orb orb-2"></div>
+    <div class="orb orb-3"></div>
+  </div>
+  <!-- ───────────── HERO / LANDING ───────────── -->
+  <header id="hero">
+    <div class="hero-glow"></div>
+    <nav id="main-nav">
+      <div class="logo">
+        <span class="logo-icon">⚡</span>
+        <span class="logo-text">FitForge</span>
+      </div>
+      <ul class="nav-links">
+        <li><a href="#features-section">Features</a></li>
+        <li><a href="#form-section">Get Started</a></li>
+      </ul>
+    </nav>
+
+    <div class="hero-content">
+      <p class="hero-tag">AI-POWERED FITNESS COACHING</p>
+      <h1>Your <span class="gradient-text">Transformation</span> Starts Here</h1>
+      <p class="hero-sub">Get a hyper-personalized diet plan, workout routine &amp; daily schedule — crafted like an elite coach with 25+ years of experience.</p>
+      <div class="hero-cta">
+        <a href="#form-section" class="btn btn-primary" id="hero-cta-btn">Build My Plan  →</a>
+        <a href="#features-section" class="btn btn-ghost">Learn More</a>
+      </div>
+      <div class="hero-stats">
+        <div class="stat"><span class="stat-num" data-count="25">0</span><span class="stat-label">Years Expertise</span></div>
+        <div class="stat"><span class="stat-num" data-count="10000">0</span><span class="stat-label">Plans Generated</span></div>
+        <div class="stat"><span class="stat-num" data-count="98">0</span><span class="stat-label">% Satisfaction</span></div>
+      </div>
+    </div>
+    <div class="scroll-indicator">
+      <div class="mouse"><div class="wheel"></div></div>
+    </div>
+  </header>
+
+  <!-- ───────────── FEATURES ───────────── -->
+  <section id="features-section">
+    <h2 class="section-title">Why <span class="gradient-text">FitForge</span>?</h2>
+    <div class="features-grid">
+      <div class="feature-card" style="--delay:.1s">
+        <div class="feature-icon">🎯</div>
+        <h3>Hyper-Personalized</h3>
+        <p>Plans tailored to your exact body type, goals, lifestyle, and budget. No cookie-cutter programs.</p>
+      </div>
+      <div class="feature-card" style="--delay:.2s">
+        <div class="feature-icon">🍛</div>
+        <h3>Indian Diet Friendly</h3>
+        <p>Real Indian foods — roti, rice, dal, paneer, chicken. Plans you can actually follow.</p>
+      </div>
+      <div class="feature-card" style="--delay:.3s">
+        <div class="feature-icon">💪</div>
+        <h3>Smart Workouts</h3>
+        <p>Gym or home — structured splits with progressive overload. Built for results.</p>
+      </div>
+      <div class="feature-card" style="--delay:.4s">
+        <div class="feature-icon">📊</div>
+        <h3>Progress Tracking</h3>
+        <p>Clear weekly checkpoints and adjustment strategies so you never plateau.</p>
+      </div>
+      <div class="feature-card" style="--delay:.5s">
+        <div class="feature-icon">🛡️</div>
+        <h3>Safe & Sustainable</h3>
+        <p>No crash diets, no dangerous practices. Only science-backed, coach-approved methods.</p>
+      </div>
+      <div class="feature-card" style="--delay:.6s">
+        <div class="feature-icon">⏰</div>
+        <h3>Full Day Routine</h3>
+        <p>Know exactly when to eat, train, and sleep. A complete daily blueprint.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ───────────── INPUT FORM ───────────── -->
+  <section id="form-section">
+    <h2 class="section-title">Tell Us About <span class="gradient-text">Yourself</span></h2>
+    <p class="section-sub">Fill in the details below and we'll craft your personalized fitness plan in seconds.</p>
+
+    <form id="fitness-form" autocomplete="off">
+      <!-- Progress Steps -->
+      <div class="form-progress">
+        <div class="step active" data-step="1"><span>1</span><p>Body</p></div>
+        <div class="step-line"></div>
+        <div class="step" data-step="2"><span>2</span><p>Goals</p></div>
+        <div class="step-line"></div>
+        <div class="step" data-step="3"><span>3</span><p>Lifestyle</p></div>
+        <div class="step-line"></div>
+        <div class="step" data-step="4"><span>4</span><p>Preferences</p></div>
+      </div>
+
+      <!-- Step 1: Body -->
+      <div class="form-step active" id="step-1">
+        <h3 class="step-title">🏋️ Body Metrics</h3>
+        <div class="form-grid">
+          <div class="form-group">
+            <label for="input-age">Age <span class="req">*</span></label>
+            <input type="number" id="input-age" min="12" max="80" placeholder="e.g. 22" required />
+          </div>
+          <div class="form-group">
+            <label for="input-gender">Gender <span class="req">*</span></label>
+            <select id="input-gender" required>
+              <option value="" disabled selected>Select</option>
+              <option value="male">Male</option>
+              <option value="female">Female</option>
+            </select>
+          </div>
+          <div class="form-group">
+            <label for="input-height">Height (cm) <span class="req">*</span></label>
+            <input type="number" id="input-height" min="100" max="250" placeholder="e.g. 175" required />
+          </div>
+          <div class="form-group">
+            <label for="input-weight">Weight (kg) <span class="req">*</span></label>
+            <input type="number" id="input-weight" min="30" max="250" step="0.1" placeholder="e.g. 72" required />
+          </div>
+        </div>
+        <div class="step-nav">
+          <div></div>
+          <button type="button" class="btn btn-primary step-next" data-next="2">Next  →</button>
+        </div>
+      </div>
+
+      <!-- Step 2: Goals -->
+      <div class="form-step" id="step-2">
+        <h3 class="step-title">🎯 Your Goals</h3>
+        <div class="form-grid">
+          <div class="form-group full">
+            <label>Primary Goal <span class="req">*</span></label>
+            <div class="radio-cards">
+              <label class="radio-card">
+                <input type="radio" name="goal" value="fat_loss" required />
+                <div class="card-body">
+                  <span class="card-icon">🔥</span>
+                  <span class="card-label">Fat Loss</span>
+                </div>
+              </label>
+              <label class="radio-card">
+                <input type="radio" name="goal" value="muscle_gain" />
+                <div class="card-body">
+                  <span class="card-icon">💪</span>
+                  <span class="card-label">Muscle Gain</span>
+                </div>
+              </label>
+              <label class="radio-card">
+                <input type="radio" name="goal" value="recomposition" />
+                <div class="card-body">
+                  <span class="card-icon">⚖️</span>
+                  <span class="card-label">Recomposition</span>
+                </div>
+              </label>
+            </div>
+          </div>
+          <div class="form-group">
+            <label for="input-target-weight">Target Weight (kg) <span class="opt">optional</span></label>
+            <input type="number" id="input-target-weight" min="30" max="200" step="0.1" placeholder="e.g. 65" />
+          </div>
+          <div class="form-group">
+            <label for="input-commitment">Commitment Level (1–10) <span class="req">*</span></label>
+            <input type="range" id="input-commitment" min="1" max="10" value="7" />
+            <div class="range-value"><span id="commitment-val">7</span>/10</div>
+          </div>
+          <div class="form-group full">
+            <label>Plan Duration <span class="req">*</span></label>
+            <div class="radio-cards">
+              <label class="radio-card">
+                <input type="radio" name="duration" value="30" required />
+                <div class="card-body">
+                  <span class="card-icon">🗓️</span>
+                  <span class="card-label">30 Days</span>
+                  <span class="card-desc">4 weeks · Quick start</span>
+                </div>
+              </label>
+              <label class="radio-card">
+                <input type="radio" name="duration" value="60" />
+                <div class="card-body">
+                  <span class="card-icon">📅</span>
+                  <span class="card-label">60 Days</span>
+                  <span class="card-desc">8 weeks · Recommended</span>
+                </div>
+              </label>
+              <label class="radio-card">
+                <input type="radio" name="duration" value="90" />
+                <div class="card-body">
+                  <span class="card-icon">🏆</span>
+                  <span class="card-label">90 Days</span>
+                  <span class="card-desc">12 weeks · Full transform</span>
+                </div>
+              </label>
+            </div>
+          </div>
+        </div>
+        <div class="step-nav">
+          <button type="button" class="btn btn-ghost step-prev" data-prev="1">←  Back</button>
+          <button type="button" class="btn btn-primary step-next" data-next="3">Next  →</button>
+        </div>
+      </div>
+
+      <!-- Step 3: Lifestyle -->
+      <div class="form-step" id="step-3">
+        <h3 class="step-title">🕐 Lifestyle & Schedule</h3>
+        <div class="form-grid">
+          <div class="form-group">
+            <label for="input-lifestyle">Activity Level <span class="req">*</span></label>
+            <select id="input-lifestyle" required>
+              <option value="" disabled selected>Select</option>
+              <option value="sedentary">Sedentary (desk job, little movement)</option>
+              <option value="moderate">Moderate (some walking/activity)</option>
+              <option value="active">Active (physical job / daily exercise)</option>
+            </select>
+          </div>
+          <div class="form-group">
+            <label for="input-waketime">Wake-up Time <span class="req">*</span></label>
+            <input type="time" id="input-waketime" value="07:00" required />
+          </div>
+          <div class="form-group">
+            <label for="input-workstart">Work / College Start <span class="req">*</span></label>
+            <input type="time" id="input-workstart" value="09:00" required />
+          </div>
+          <div class="form-group">
+            <label for="input-workend">Work / College End <span class="req">*</span></label>
+            <input type="time" id="input-workend" value="17:00" required />
+          </div>
+          <div class="form-group full medical-input-group">
+            <label for="input-medical">
+              Medical Conditions / Injuries
+              <span class="ai-badge">🤖 AI-Analyzed</span>
+            </label>
+            <textarea id="input-medical" rows="3" placeholder="Describe any medical conditions, injuries, or health concerns in detail. Examples:&#10;• Lower back pain / herniated disc&#10;• PCOD / Thyroid / Diabetes&#10;• Knee injury / shoulder impingement&#10;• Heart condition / high blood pressure&#10;&#10;Leave blank or type 'none' if you have no conditions."></textarea>
+            <p class="medical-hint">🛡️ Our AI will deeply analyze your condition, modify exercises to avoid injury, adjust your diet for your health, and warn you if intense training isn't safe.</p>
+          </div>
+        </div>
+        <div class="step-nav">
+          <button type="button" class="btn btn-ghost step-prev" data-prev="2">←  Back</button>
+          <button type="button" class="btn btn-primary step-next" data-next="4">Next  →</button>
+        </div>
+      </div>
+
+      <!-- Step 4: Preferences -->
+      <div class="form-step" id="step-4">
+        <h3 class="step-title">🍽️ Diet & Training Preferences</h3>
+        <div class="form-grid">
+          <div class="form-group">
+            <label for="input-diet">Diet Preference <span class="req">*</span></label>
+            <select id="input-diet" required>
+              <option value="" disabled selected>Select</option>
+              <option value="veg">Vegetarian</option>
+              <option value="nonveg">Non-Vegetarian</option>
+              <option value="eggetarian">Eggetarian</option>
+            </select>
+          </div>
+          <div class="form-group">
+            <label for="input-budget">Monthly Food Budget <span class="req">*</span></label>
+            <select id="input-budget" required>
+              <option value="" disabled selected>Select</option>
+              <option value="low">Low (₹3,000–5,000)</option>
+              <option value="medium">Medium (₹5,000–10,000)</option>
+              <option value="high">High (₹10,000+)</option>
+            </select>
+          </div>
+          <div class="form-group full">
+            <label for="input-eating-habits">Current Eating Habits <span class="opt">optional</span></label>
+            <textarea id="input-eating-habits" rows="2" placeholder="e.g. Skip breakfast, eat late at night, lots of junk food..."></textarea>
+          </div>
+          <div class="form-group full">
+            <label>Gym Access <span class="req">*</span></label>
+            <div class="radio-cards small">
+              <label class="radio-card">
+                <input type="radio" name="gym" value="yes" required />
+                <div class="card-body">
+                  <span class="card-icon">🏋️</span>
+                  <span class="card-label">Yes, Gym</span>
+                </div>
+              </label>
+              <label class="radio-card">
+                <input type="radio" name="gym" value="no" />
+                <div class="card-body">
+                  <span class="card-icon">🏠</span>
+                  <span class="card-label">No, Home</span>
+                </div>
+              </label>
+            </div>
+          </div>
+          <div class="form-group">
+            <label for="input-experience">Workout Experience <span class="req">*</span></label>
+            <select id="input-experience" required>
+              <option value="" disabled selected>Select</option>
+              <option value="beginner">Beginner (0–6 months)</option>
+              <option value="intermediate">Intermediate (6+ months)</option>
+            </select>
+          </div>
+        </div>
+        <div class="step-nav">
+          <button type="button" class="btn btn-ghost step-prev" data-prev="3">←  Back</button>
+          <button type="submit" class="btn btn-primary btn-generate" id="generate-btn">
+            <span class="btn-text">⚡ Generate My Plan</span>
+            <span class="btn-loader" style="display:none">
+              <span class="spinner"></span> Building your plan...
+            </span>
+          </button>
+        </div>
+      </div>
+    </form>
+  </section>
+
+  <!-- ───────────── RESULTS ───────────── -->
+  <section id="results-section" style="display:none">
+    <div class="results-header">
+      <h2 class="section-title">Your <span class="gradient-text">Personalized</span> Plan</h2>
+      <p class="section-sub">Here's your complete transformation blueprint. Follow this consistently for visible results.</p>
+      <div class="results-actions">
+        <button class="btn btn-primary" id="download-btn" onclick="downloadPlan()">📥 Download PDF</button>
+        <button class="btn btn-ghost" id="restart-btn" onclick="restart()">🔄 Start Over</button>
+      </div>
+    </div>
+
+    <!-- Results Cards -->
+    <div id="results-container"></div>
+  </section>
+
+  <!-- ───────────── FOOTER ───────────── -->
+
+  <footer id="main-footer">
+    <div class="footer-content">
+      <div class="footer-brand">
+        <span class="logo-icon">⚡</span>
+        <span class="logo-text">FitForge</span>
+      </div>
+      <p class="footer-disclaimer">⚠️ Disclaimer: This tool provides general fitness guidance and is NOT a substitute for professional medical advice. Always consult a healthcare provider before starting any new diet or exercise program.</p>
+      <p class="footer-copy">&copy; 2026 FitForge. Built with 💪 for your transformation.</p>
+    </div>
+  </footer>
+
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/html2pdf.js/0.10.1/html2pdf.bundle.min.js"></script>
+  <script src="app.js?v=2"></script>
+</body>
+</html>
